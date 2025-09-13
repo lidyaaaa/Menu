@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Style khusus untuk Toolbar supaya teks menu putih -->
+    <style name="ToolbarWhiteText" parent="ThemeOverlay.AppCompat.Dark.ActionBar">
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="actionMenuTextColor">@color/white</item>
+    </style>
+
+    <!-- Style khusus popup menu (submenu dropdown) supaya teks putih -->
+    <style name="PopupMenuDark" parent="ThemeOverlay.AppCompat.Dark">
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>
